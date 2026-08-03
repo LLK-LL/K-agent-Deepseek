@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "state", "main_deck", "includes", "commands", "gates"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "state": {"const": "PLAN_LOCK"},
+    "main_deck": {"type": "string", "minLength": 1},
+    "includes": {"type": "array", "items": {"type": "string"}},
+    "commands": {"type": "object"},
+    "gates": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["READY", "BLOCKED"]},
+    "blocked_reason": {"type": "string"}
+  },
+  "additionalProperties": true
+}

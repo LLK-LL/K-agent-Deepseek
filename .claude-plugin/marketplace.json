@@ -1,0 +1,13 @@
+{
+  "name": "lsdyna-kagent-marketplace",
+  "owner": {
+    "name": "K AGENT"
+  },
+  "plugins": [
+    {
+      "name": "lsdyna-kagent",
+      "source": "./",
+      "description": "LS-DYNA K-file authoring agent with local solver verification and reuse-first academic search for literature-backed engineering inputs"
+    }
+  ]
+}

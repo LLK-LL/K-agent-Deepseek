@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "state", "route", "units", "task", "deliverables", "assumptions"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "state": {"const": "SPEC_LOCK"},
+    "route": {"enum": ["template", "existing-deck", "no-template"]},
+    "units": {"type": "string", "minLength": 3},
+    "task": {"type": "string", "minLength": 1},
+    "deliverables": {"type": "array", "items": {"type": "string"}},
+    "assumptions": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

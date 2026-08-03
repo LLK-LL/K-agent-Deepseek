@@ -1,0 +1,26 @@
+# heavy official manuals - fetch with skills/lsdyna-kfile/scripts/fetch_manuals.py
+skills/lsdyna-kfile/knowledge/manuals/*.pdf
+skills/lsdyna-kfile/knowledge/manuals/keyword_index.json
+
+__pycache__/
+*.pyc
+
+# local packaging outputs and planning notes
+deliverables/
+docs/superpowers/
+skills/lsdyna-kfile/.reduced/
+
+# generated runtime/cache files from bundled academic-search
+skills/lsdyna-kfile/vendor/**/__pycache__/
+skills/lsdyna-kfile/vendor/**/*.pyc
+skills/lsdyna-kfile/vendor/**/.cache/
+skills/lsdyna-kfile/vendor/**/.env
+skills/lsdyna-kfile/vendor/**/pybliometrics.cfg
+
+# Reasonix/DeepSeek local credentials and runtime caches
+.env
+!.env.example
+skills/lsdyna-kfile-deepseek/**/__pycache__/
+skills/lsdyna-kfile-deepseek/**/*.pyc
+skills/lsdyna-kfile-deepseek/**/.cache/
+skills/lsdyna-kfile-deepseek/**/.env
